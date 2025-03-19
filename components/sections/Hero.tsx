@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -37,16 +38,22 @@ export function Hero({ name, summary, email }: HeroProps) {
               className="w-40 h-40 md:w-48 md:h-48 relative mb-6 md:mb-0"
             >
               <div className="w-full h-full rounded-full overflow-hidden border-4 border-sky-500/50 shadow-xl shadow-sky-500/20 relative group">
-                <img 
-                  src="/profile-photo.jpg" 
-                  alt={name} 
-                  className="w-full h-full object-cover transition-all duration-300 group-hover:scale-105"
-                />
+                <div className="w-full h-full">
+                  <Image 
+                    src="/profile-photo.jpg" 
+                    alt={name} 
+                    width={192}
+                    height={192}
+                    className="object-contain transition-all duration-300 group-hover:scale-105"
+                    style={{ objectPosition: "center 10%" }}
+                    priority={true}
+                  />
+                </div>
                 <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
               
               {/* LinkedIn badge */}
-              <div className="absolute -bottom-2 -right-2 w-16 h-16 bg-black rounded-full border-2 border-sky-500 flex items-center justify-center shadow-lg">
+              <div className="absolute -bottom-2 -right-2 w-14 h-14 bg-black rounded-full border-2 border-sky-500 flex items-center justify-center shadow-lg">
                 <a 
                   href="https://www.linkedin.com/in/rahul-patel-889459229" 
                   target="_blank" 

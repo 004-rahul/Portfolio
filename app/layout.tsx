@@ -7,8 +7,11 @@ import { QueryProvider } from "@/lib/query-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Sleek Portfolio",
+  title: "Rahul Patel - Portfolio",
   description: "A modern portfolio website built with Next.js",
+  icons: {
+    icon: "/profile.png",
+  },
 };
 
 export default function RootLayout({
