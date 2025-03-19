@@ -34,7 +34,7 @@ export function Hero({ name, summary, email }: HeroProps) {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.2, duration: 0.5 }}
-              className="w-48 h-48 md:w-64 md:h-64 relative mb-6 md:mb-0"
+              className="w-40 h-40 md:w-48 md:h-48 relative mb-6 md:mb-0"
             >
               <div className="w-full h-full rounded-full overflow-hidden border-4 border-sky-500/50 shadow-xl shadow-sky-500/20 relative group">
                 <img 
@@ -75,7 +75,7 @@ export function Hero({ name, summary, email }: HeroProps) {
               transition={{ delay: 0.3, duration: 0.5 }}
               className="text-center md:text-left"
             >
-              <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-sky-600">
+              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-sky-600">
                 Hi, I'm {name}
               </h1>
               <div className="w-24 h-1 bg-sky-500 mx-auto md:mx-0 mb-8 rounded-full" />
