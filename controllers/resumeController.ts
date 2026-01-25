@@ -9,7 +9,7 @@ export async function getResumeData(): Promise<ResumeData> {
       name: "Rahul Patel",
       email: "rahulpatel.bca10@gmail.com",
       phone: "+91 9904300297",
-      summary: "Results-driven .NET Developer with 3+ years of experience in architecting, developing, and optimizing high-performance web applications. Adept at leveraging .NET Core, ASP.NET, MVC, and SQL to build scalable, secure, and maintainable solutions. Strong expertise in third-party API integration, payment gateways, and real-time features using SignalR and Firebase. Proven ability to collaborate with cross-functional teams, drive agile development, and deliver projects on time."
+      summary: "Software Engineer with 4+ years of experience in web development using .NET Core, ASP.NET MVC, SQL Server, and PostgreSQL. Skilled in building backend modules, integrating third-party APIs, and implementing payment gateways. Proven ability to work with cross-functional teams to add new functionalities and solve complex technical issues. Focused on writing clear code and delivering high-quality web solutions."
     },
     experience: [
       {
