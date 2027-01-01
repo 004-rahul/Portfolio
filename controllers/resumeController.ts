@@ -1,88 +1,22 @@
 import { ResumeData } from "@/models/resumeModel";
-
-// This function would typically fetch data from an API or database
-// For now, we'll return mock data
 export async function getResumeData(): Promise<ResumeData> {
-  // Data from the original server/storage.ts file
   return {
-    personalInfo: {
-      name: "Rahul Patel",
-      email: "rahulpatel.bca10@gmail.com",
-      phone: "+91 9904300297",
-      summary: "Software Engineer with 4+ years of experience in web development using .NET Core, ASP.NET MVC, SQL Server, and PostgreSQL. Skilled in building backend modules, integrating third-party APIs, and implementing payment gateways. Proven ability to work with cross-functional teams to add new functionalities and solve complex technical issues. Focused on writing clear code and delivering high-quality web solutions."
-    },
+    personalInfo: { name: "Rahul Patel", email: "rahulpatel.dev.in@gmail.com", summary: "Software Engineer with five years of production experience across eDiscovery, telehealth, HR systems and education. Works on backend APIs, applied AI, data performance, cloud messaging and third-party integrations." },
     experience: [
-      {
-        title: "Software Developer (.NET Developer)",
-        company: "Vision Infotech, Navsari",
-        location: "Navsari, Gujarat",
-        date: "Feb 2024 – Present",
-        description: [
-          "Analyzed and translated client requirements into structured, efficient, and scalable solutions.",
-          "Developed new modules and optimized existing code, reducing latency and enhancing maintainability.",
-          "Conducted code reviews and collaborated with teams to maintain best practices and coding standards.",
-          "Managed database schema changes and optimized queries, improving data retrieval speed."
-        ],
-        skills: ["ASP.NET", "MVC", "SQL", "API Integration"]
-      },
-      {
-        title: "Software Developer (.NET Developer)",
-        company: "Zibma Infotech, Surat",
-        location: "Surat, Gujarat",
-        date: "Dec 2021 – Jan 2024",
-        description: [
-          "Designed and developed Zibma School ERP, a feature-rich school management system used by multiple institutions.",
-          "Implemented new features, fixed bugs, and optimized database queries.",
-          "Integrated Google Maps API for bus tracking, enhancing real-time monitoring capabilities.",
-          "Implemented payment gateways like CCAvenue and PayPal, ensuring secure and seamless transactions.",
-          "Collaborated with mobile developers to build API-driven solutions, ensuring smooth cross-platform functionality."
-        ],
-        skills: ["ASP.NET", "SQL", "API Integration", "SignalR", "Firebase"]
-      }
+      {title:"Software Engineer",company:"Casepoint",location:"Surat, India",date:"May 2025 – Present",description:["Integrated vLLM into the AI Investigator Agent and built hierarchical document summarization; co-developed final report generation.","Reduced email processing time per run from 7–10 hours to 1–1.5 hours using SES, EventBridge and concurrent SQS consumers.","Combined 11 SQL queries into two set-based executions; 6 million documents took 3–4 minutes versus 15–20 minutes for 3 million.","Contributed to English-to-French multilingual processing within the FOIA module; tuned SQL Server and PostgreSQL queries separately."],skills:["C#", ".NET","vLLM","AWS","SQL Server","PostgreSQL"]},
+      {title:"Junior .NET Developer",company:"Vision Infotech",location:"Navsari, India",date:"Feb 2024 – Apr 2025",description:["Built VCDoctor REST APIs and SignalR chat, Firebase notifications, Vonage video and Stripe/PayPal payments.","Developed HRMS employee and payroll APIs; optimized SQL and added server-side pagination."],skills:[".NET Core","REST APIs","SignalR","SQL Server","Firebase"]},
+      {title:".NET Developer",company:"Zibma Infotech",location:"Surat, India",date:"Dec 2021 – Jan 2024",description:["Built school ERP .NET Core Web APIs with role-based access and custom reports.","Tuned stored procedures and paginated reports for more than 100,000 records.","Integrated Firebase, Google Maps, PayPal and CCAvenue."],skills:[".NET Core","ASP.NET","SQL Server","REST APIs"]}
     ],
-    projects: [
-      {
-        title: "VCDoctor - Telehealth Platform",
-        description: "A web-based telehealth platform that enables seamless virtual consultations between patients and doctors. The system allows for secure appointment scheduling, real-time communication, and digital prescriptions, improving healthcare accessibility and efficiency. It integrates payment processing and ensures compliance with healthcare standards.",
-        technologies: ["ASP.NET MVC", "SQL", "SignalR", "Firebase", "Third Party APIs"]
-      },
-      {
-        title: "HRMS - Human Resource Management System",
-        description: "A comprehensive HR management system designed to streamline employee lifecycle processes, including attendance tracking, payroll processing, leave management, and performance evaluations. The platform centralizes workforce data, enhancing decision-making and operational efficiency for HR teams.",
-        technologies: ["ASP.NET MVC", "SQL", "JavaScript"]
-      },
-      {
-        title: "Tantu Healthcare",
-        description: "A healthcare management platform designed to streamline patient records, doctor appointments, and hospital workflows. It enables digital prescriptions, billing automation, and compliance tracking, improving operational efficiency for healthcare providers.",
-        technologies: ["ASP.NET MVC", "SQL", "jQuery", "Bootstrap"]
-      },
-      {
-        title: "Kolabtree - Freelance Marketplace for Scientists",
-        description: "A freelance marketplace that connects scientists, researchers, and industry experts with businesses for consulting, research, and data analysis projects. The platform supports project bidding, contract management, and secure payment transactions for seamless collaboration.",
-        technologies: ["ASP.NET MVC", "SQL", "JavaScript", "Payment Gateways"]
-      },
-      {
-        title: "Zibma School ERP",
-        description: "A comprehensive school management system that digitizes student enrollment, attendance, fee management, exam results, and transportation tracking. It provides an integrated platform for schools, parents, and students, ensuring smooth operations and better communication.",
-        technologies: ["ASP.NET MVC", "SQL", "Google Maps API", "SignalR"]
-      }
+    projects:[
+      {title:"FOIA multilingual processing",description:"Contributed to English-to-French multilingual content processing within the FOIA module.",technologies:["C#",".NET","Multilingual content processing"]},
+      {title:"Event-driven email processing",description:"Professional work at Casepoint: SES, EventBridge and concurrent SQS consumers replaced a sequential job.",technologies:["AWS SES","EventBridge","SQS",".NET"]},
+      {title:"AI Investigator",description:"Professional work at Casepoint: vLLM integration, staged document summaries and final report generation.",technologies:["vLLM","Structured LLM inputs and outputs","Hierarchical summarization"]},
+      {title:"Document eligibility counts",description:"Professional work at Casepoint: optimized SQL query execution for embedding eligibility counts.",technologies:["SQL Server","PostgreSQL","T-SQL"]},
+      {title:"VCDoctor",description:"Telehealth APIs, messaging, video consultations and payments.",technologies:[".NET","SignalR","Firebase","Vonage","Stripe","PayPal"]},
+      {title:"HRMS",description:"Employee and payroll APIs and data retrieval optimization.",technologies:[".NET Core","SQL Server","Angular"]},
+      {title:"School ERP",description:"Role-based access, custom reports, payment and notification integrations.",technologies:[".NET Core","SQL Server","Firebase","Google Maps"]}
     ],
-    skills: {
-      frontend: ["HTML", "CSS", "JavaScript", "Typescript", "ReactJS"],
-      backend: ["ASP.NET", "MVC", ".NET Core", "REST API", "Entity Framework", "LINQ"],
-      databases: ["MSSQL"],
-      versionControl: ["GitHub", "TortoiseSVN"],
-      tools: ["Visual Studio", "VS Code", "Postman"],
-      other: ["Third Party API Integration", "Firebase", "SignalR", "Agile (Scrum, JIRA)"]
-    },
-    education: [
-      {
-        degree: "Bachelor of Computer Applications",
-        school: "VNSGU",
-        location: "Gujarat, India",
-        duration: "2017-2020",
-        score: "CGPA-6.87/10"
-      }
-    ]
+    skills:{frontend:["HTML","CSS","JavaScript"],backend:["C#",".NET Core",".NET Framework","ASP.NET Core","ASP.NET MVC","EF Core","LINQ","REST APIs"],databases:["SQL Server","PostgreSQL","T-SQL","Redis"],versionControl:["Git","GitHub"],tools:["Postman","Swagger","xUnit","Azure DevOps"],other:["AWS SES","EventBridge","SQS","RabbitMQ","SignalR","WebSockets","OAuth 2.0","JWT","vLLM","Structured LLM inputs and outputs","Hierarchical summarization"]},
+    education:[{degree:"Bachelor of Computer Applications",school:"Veer Narmad South Gujarat University",location:"Surat, India",duration:"2017–2020",score:""}]
   };
-} 
+}
